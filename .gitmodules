@@ -1,0 +1,3 @@
+[submodule "fatura"]
+	path = fatura
+	url = https://github.com/f/fatura

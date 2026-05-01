@@ -10,7 +10,7 @@ import { fileURLToPath } from "url";
 const execFileAsync = promisify(execFile);
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const REPO_ROOT = path.resolve(__dirname, "..", "..");
+const REPO_ROOT = path.resolve(__dirname, "..", "fatura");
 
 function resolveSafePath(relativePath: string): string {
     const resolved = path.resolve(REPO_ROOT, relativePath);
